@@ -1,0 +1,11 @@
+# ambiente virtual
+.venv/
+
+# cache python
+__pycache__/
+
+# checkpoints do jupyter
+.ipynb_checkpoints/
+
+# arquivos do sistema
+.DS_Store
