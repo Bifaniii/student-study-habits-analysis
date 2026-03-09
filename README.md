@@ -28,4 +28,8 @@ Identificar padrões que possam indicar quais fatores influenciam o desempenho a
 ## Como executar
 
 1. Clone o repositório
-2. Instale as dependências
+2. Instale as dependências  
+`pip install -r requirements.txt`  
+3. Abra o notebook:  
+`jupyter notebook analise.ipynb`
+4. Kernel → Restart & Run All
